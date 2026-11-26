@@ -1,0 +1,1 @@
+"""VākyaRama API application package."""

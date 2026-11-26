@@ -1,0 +1,76 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+.next/
+.nuxt/
+.output/
+.vercel/
+.turbo/
+dist/
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime and generated content
+logs/
+*.log
+*.tmp
+*.swp
+.tmp/
+tmp/
+local_data/
+local_uploads/
+
+# Research/model artifacts — keep outside this software repository
+model_artifacts/
+checkpoints/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.model
+*.h5
+*.tflite
+
+# Local datasets and embedding/index exports — do not commit by default
+datasets/
+raw_data/
+embeddings/
+vector_indexes/
+
+# Generated media — add deliberately only after review
+generated_media/
+generated_assets/
+apps/web/public/generated/
+services/api/generated/
